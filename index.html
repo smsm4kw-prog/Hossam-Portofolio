@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description"
+        content="Front-end developer portfolio showcasing modern, responsive, and high-performance websites with clean code and engaging user experiences.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML, CSS, JavaScript ,botstrap,Portofolio ,Front-end , programmer ">
+    <meta name="author" content="Hossam Mostafa">
+
+    <title>Hossam Mostafa | Portofolio </title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="shortcut icon" href="image/logo.png" type="image/x-icon"> <!-- Link Favication -->
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <canvas id="stars"></canvas>
+
+    <nav class="navbar navbar-expand-md  sticky-top">
+        <div class="container">
+
+            <ul class="navbar-nav">
+                <a class="navbar-brand fs-3 fw-bold text_color" href="#"> <span class="text_color_s ">H</span>ossam
+                    <span class="text_color_s">M</span>ostafa</a>
+            </ul>
+
+            <button class="navbar-toggler bg-nav" type="button" data-bs-toggle="collapse" data-bs-target="#nav_id"
+                aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+
+            <div class="collapse navbar-collapse justify-content-evenly" id="nav_id">
+                <ul class="navbar-nav">
+                    <li class="nav-item"> <a class="nav-link text_color mx-2" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item"> <a class="nav-link text_color mx-2" href="#about">About</a></li>
+                    <li class="nav-item"> <a class="nav-link text_color mx-2" href="#services">Services</a></li>
+                    <li class="nav-item"> <a class="nav-link text_color mx-2" href="#Myprojects">My Projects</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header>
+        <div id="home" class="home background container">
+            <div class="row my-5">
+                <div class="col-12 col-md-6">
+                    <h2 class="m-5">Hello, I'm</h2>
+                    <h1 class="mt-5 ms-4"><span class="text_color_s ">H</span>ossam <span
+                            class="text_color_s ">M</span>ostafa</h1>
+                    <h3 class="text_color_s m-3">Front - End Developer</h3>
+                    <p class="ms-3">Specialized in building modern, responsive, and pixel-perfect web interfaces.</p>
+                    <a href="#Myprojects" class="glow-btn ms-3 my-4 ">View My Work</a>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="d-flex justify-content-center my-5 ">
+                        <img src="image/me.jpg " alt="me" class="imge rounded-circle ">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="about container background">
+            <div class="about-head text-center my-5">
+                <h2 class="my-4">About<span class="text_color_s"> Me</span></h2>
+                <h3 class="mb-3"><span class="text_color_s">H</span>ossam <span class="text_color_s ">M</span>ostafa
+                </h3>
+                <h4>Front - End Developer</h4>
+            </div>
+            <div class="about-content text-center p-4">
+                <p>I am a passionate Front-End Developer based in Egypt, dedicated to crafting visually stunning and
+                    highly functional websites. I bridge the gap between design and technology, ensuring every project
+                    is not only beautiful but also fast, responsive, and user-friendly.</p>
+            </div>
+            <div class="about-card">
+                <h4 class="text-center text_color_s fs-3">Tech Stack</h4>
+                <div class="card-tols text-center">
+                    <img src="image/Html.png" alt="Html logo">
+                    <img src="image/Css.png" alt="css logo">
+                    <img src="image/JavaScript.png" alt="JavaScript logo">
+                    <img src="image/Bootstrap.png" alt="bootstrap logo">
+                    <img src="image/Tailwind.png" alt="tailwind logo">
+                    <img src="image/Githup.png" alt="Git hup logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container background ">
+            <h2 class="section-title m-4">My <span>Services</span></h2>
+            <div class="services-grid ">
+                <div class="service-card my-5">
+                    <div class="service-icon ">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Building robust and interactive user interfaces using modern tech stacks.</p>
+                </div>
+                <div class="service-card my-5 ">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Crafting visually stunning websites that adapt flawlessly to any screen size and devices.</p>
+                </div>
+                <div class="service-card my-5">
+                    <div class="service-icon">
+                        <i class="fab fa-figma"></i>
+                    </div>
+                    <h3>Figma to HTML/CSS</h3>
+                    <p>Precisely translating pixel-perfect designs from Figma into clean, performant and modern code.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Myprojects" class="py-5 text-white">
+        <div class="container background p-5">
+            <h2 class="text-center mb-5">My <span style="color: #62cdff;">Projects</span></h2>
+            <div id="projectCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="project-card-large d-flex align-items-center">
+                            <div class="row w-100 align-items-center">
+                                <div class="col-md-6 mb-4 mb-md-0">
+                                    <div class="img-container">
+                                        <img src="image/Furni.png" class="img-fluid rounded-4 shadow" alt="Project 1">
+                                    </div>
+                                </div>
+                                <div class="col-md-6 text-start px-md-5">
+                                    <h3 class="fw-bold mb-3">Furni Shop</h3>
+                                    <div class="tags mb-3">
+                                        <span
+                                            class="badge rounded-pill border border-info text-info me-2">Bootstrap</span>
+                                        <span
+                                            class="badge rounded-pill border border-info text-info me-2">JavaScript</span>
+                                    </div>
+                                    <p class="text-secondary mb-4">A high-performance online store with smooth
+                                        transitions and a user-friendly interface. Fully responsive and optimized for
+                                        all devices.</p>
+                                    <div class="d-flex gap-3">
+                                        <a href="https://smsm4kw-prog.github.io/Furni-Project/" class="btn btn-primary rounded-pill px-4 shadow-sm">Live Demo</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-card-large d-flex align-items-center">
+                            <div class="row w-100 align-items-center">
+                                <div class="col-md-6 mb-4 mb-md-0">
+                                    <div class="img-container">
+                                        <img src="image/Appexy.png" class="img-fluid rounded-4 shadow" alt="Project 2">
+                                    </div>
+                                </div>
+                                <div class="col-md-6 text-start px-md-5">
+                                    <h3 class="fw-bold mb-3">APPEXY</h3>
+                                    <div class="tags mb-3">
+                                        <span
+                                            class="badge rounded-pill border border-info text-info me-2">Tailwind</span>
+                                        
+                                    </div>
+                                    <p class="text-secondary mb-4">Crafted a high-converting landing page for the Appexy mobile app. Implementing modern Tailwind techniques  to ensure a pixel-perfect design and an intuitive navigation flow for mobile users.</p>
+                                    <div class="d-flex gap-3">
+                                        <a href="https://smsm4kw-prog.github.io/APPEXY/" class="btn btn-primary rounded-pill px-4 shadow-sm">Live Demo</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-card-large d-flex align-items-center">
+                            <div class="row w-100 align-items-center">
+                                <div class="col-md-6 mb-4 mb-md-0">
+                                    <div class="img-container">
+                                        <img src="image/Restrunt.png" class="img-fluid rounded-4 shadow" alt="Project 3">
+                                    </div>
+                                </div>
+                                <div class="col-md-6 text-start px-md-5">
+                                    <h3 class="fw-bold mb-3">Restaurant</h3>
+                                    <div class="tags mb-3">
+                                        <span
+                                            class="badge rounded-pill border border-info text-info me-2">Css</span>
+                                        <span
+                                            class="badge rounded-pill border border-info text-info me-2">JavaScript</span>
+                                    </div>
+                                    <p class="text-secondary mb-4">Modern, high-converting restaurant landing page designed with a 'Mobile-First' approach. Crafted using Custom CSS to create a mouth-watering visual experience with elegant typography and high-quality image galleries.</p>
+                                    <div class="d-flex gap-3">
+                                        <a href="https://smsm4kw-prog.github.io/onsite-3/" class="btn btn-primary rounded-pill px-4 shadow-sm">Live Demo</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon p-3 bg-dark rounded-circle border border-info"aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon p-3 bg-dark rounded-circle border border-info"
+                        aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section py-5">
+    <div class="container border-top border-secondary pt-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start mb-4 mb-md-0">
+                <h3 class="fw-bold mb-0">Hossam <span style="color: #62cdff;">Mostafa</span></h3>
+                <p class="text-secondary small mt-2">Front-End Developer based in Egypt.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <p class="mb-0 text-secondary small">© 2026 All Rights Reserved.</p>
+                <p class="text-secondary small">Designed & Built by <span style="color: #62cdff;">Hossam</span></p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html
